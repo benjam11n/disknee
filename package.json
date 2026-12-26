@@ -76,5 +76,6 @@
     "tsx": "^4.20.6",
     "typescript": "^5",
     "ultracite": "7.3.2"
-  }
+  },
+  "packageManager": "pnpm@12.30.1"
 }
